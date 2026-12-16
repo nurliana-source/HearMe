@@ -95,7 +95,7 @@ NORM_PARAMS_PATH = os.path.join(MODEL_DIR, 'norm_params.pkl')
 HISTORY_FILE = os.path.join(BASE_DIR, 'history_data.json')
 
 # URL Webhook n8n (Bisa diatur di file .env)
-N8N_WEBHOOK_URL = os.getenv('N8N_WEBHOOK_URL', 'http://localhost:5678/webhook/chat-voice')
+N8N_WEBHOOK_URL = os.getenv('N8N_WEBHOOK_URL', '')
 N8N_TIMEOUT_SECONDS = 60
 
 print(f"📁 Model path: {MODEL_PATH}")
